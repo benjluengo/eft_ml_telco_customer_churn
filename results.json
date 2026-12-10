@@ -1,0 +1,737 @@
+{
+  "estabilidad": {
+    "Regresión Logística": {
+      "F1 inicial CV": 59.30783839073995,
+      "F1 inicial train": 60.23139610854107,
+      "Brecha inicial pp": 0.9235577178011156,
+      "F1 optimizado CV": 62.96289760978,
+      "F1 optimizado train": 63.37361435558767,
+      "Brecha optimizada pp": 0.41071674580767104,
+      "DE CV pp": 2.137435809291075
+    },
+    "Árbol de Decisión": {
+      "F1 inicial CV": 48.08736882643558,
+      "F1 inicial train": 99.68140488093327,
+      "Brecha inicial pp": 51.59403605449771,
+      "F1 optimizado CV": 61.93539721212385,
+      "F1 optimizado train": 62.232886761428354,
+      "Brecha optimizada pp": 0.2974895493044971,
+      "DE CV pp": 1.8193840526561946
+    },
+    "Random Forest": {
+      "F1 inicial CV": 54.75275769690696,
+      "F1 inicial train": 99.68200829791044,
+      "Brecha inicial pp": 44.92925060100348,
+      "F1 optimizado CV": 62.931525707646216,
+      "F1 optimizado train": 72.8635600420649,
+      "Brecha optimizada pp": 9.932034334418683,
+      "DE CV pp": 1.8762028343390518
+    },
+    "XGBoost": {
+      "F1 inicial CV": 55.82690674945899,
+      "F1 inicial train": 91.11076338092492,
+      "Brecha inicial pp": 35.28385663146592,
+      "F1 optimizado CV": 63.67108245783795,
+      "F1 optimizado train": 74.45920958135258,
+      "Brecha optimizada pp": 10.788127123514634,
+      "DE CV pp": 1.2894782227709944
+    }
+  },
+  "folds": {
+    "Regresión Logística": {
+      "Fold 1": 65.1595744680851,
+      "Fold 2": 59.308510638297875,
+      "Fold 3": 62.05997392438071,
+      "Fold 4": 64.87179487179488,
+      "Fold 5": 63.41463414634146
+    },
+    "Árbol de Decisión": {
+      "Fold 1": 61.05834464043419,
+      "Fold 2": 59.74025974025974,
+      "Fold 3": 61.83699870633894,
+      "Fold 4": 61.799217731421116,
+      "Fold 5": 65.24216524216524
+    },
+    "Random Forest": {
+      "Fold 1": 64.31593794076164,
+      "Fold 2": 59.324522760646104,
+      "Fold 3": 62.849162011173185,
+      "Fold 4": 64.15620641562064,
+      "Fold 5": 64.0117994100295
+    },
+    "XGBoost": {
+      "Fold 1": 63.812154696132595,
+      "Fold 2": 61.88466947960619,
+      "Fold 3": 62.55144032921811,
+      "Fold 4": 64.93860845839018,
+      "Fold 5": 65.1685393258427
+    }
+  },
+  "prueba": {
+    "Regresión Logística": {
+      "Accuracy": 0.7416607523066004,
+      "Precision": 0.5086505190311419,
+      "Recall": 0.786096256684492,
+      "F1-score": 0.6176470588235294,
+      "ROC-AUC": 0.8407527965072722,
+      "VP": 294,
+      "FN": 80,
+      "FP": 284,
+      "VN": 751
+    },
+    "Árbol de Decisión": {
+      "Accuracy": 0.7459190915542938,
+      "Precision": 0.5140350877192983,
+      "Recall": 0.7834224598930482,
+      "F1-score": 0.6207627118644068,
+      "ROC-AUC": 0.8144126688883723,
+      "VP": 293,
+      "FN": 81,
+      "FP": 277,
+      "VN": 758
+    },
+    "Random Forest": {
+      "Accuracy": 0.7700496806245565,
+      "Precision": 0.5480769230769231,
+      "Recall": 0.7620320855614974,
+      "F1-score": 0.6375838926174496,
+      "ROC-AUC": 0.8404234157431089,
+      "VP": 285,
+      "FN": 89,
+      "FP": 235,
+      "VN": 800
+    },
+    "XGBoost": {
+      "Accuracy": 0.7537260468417317,
+      "Precision": 0.5245009074410163,
+      "Recall": 0.7727272727272727,
+      "F1-score": 0.6248648648648648,
+      "ROC-AUC": 0.8365948487431865,
+      "VP": 289,
+      "FN": 85,
+      "FP": 262,
+      "VN": 773
+    }
+  },
+  "costos": {
+    "1": {
+      "Random Forest": 324,
+      "Regresión Logística": 364,
+      "XGBoost": 347,
+      "Árbol de Decisión": 358
+    },
+    "2": {
+      "Random Forest": 413,
+      "Regresión Logística": 444,
+      "XGBoost": 432,
+      "Árbol de Decisión": 439
+    },
+    "4": {
+      "Random Forest": 591,
+      "Regresión Logística": 604,
+      "XGBoost": 602,
+      "Árbol de Decisión": 601
+    },
+    "6": {
+      "Random Forest": 769,
+      "Regresión Logística": 764,
+      "XGBoost": 772,
+      "Árbol de Decisión": 763
+    }
+  },
+  "clusters": {
+    "0": {
+      "Clientes": 1351,
+      "Abandonan": 103,
+      "Antiguedad_promedio": 29.993338267949667,
+      "Cargo_mensual_promedio": 22.72461139896373,
+      "Tasa abandono (%)": 7.623982235381199,
+      "Contract predominante": "Two year",
+      "Contract predominante (%)": 39.67431532198372,
+      "OnlineSecurity predominante": "No internet service",
+      "OnlineSecurity predominante (%)": 89.85936343449296,
+      "PaymentMethod predominante": "Mailed check",
+      "PaymentMethod predominante (%)": 49.22279792746114
+    },
+    "1": {
+      "Clientes": 2384,
+      "Abandonan": 1146,
+      "Antiguedad_promedio": 13.901426174496644,
+      "Cargo_mensual_promedio": 71.72160234899329,
+      "Tasa abandono (%)": 48.07046979865772,
+      "Contract predominante": "Month-to-month",
+      "Contract predominante (%)": 93.41442953020133,
+      "OnlineSecurity predominante": "No",
+      "OnlineSecurity predominante (%)": 82.4244966442953,
+      "PaymentMethod predominante": "Electronic check",
+      "PaymentMethod predominante (%)": 55.11744966442953
+    },
+    "2": {
+      "Clientes": 1899,
+      "Abandonan": 246,
+      "Antiguedad_promedio": 57.58767772511848,
+      "Cargo_mensual_promedio": 86.42977883096366,
+      "Tasa abandono (%)": 12.954186413902054,
+      "Contract predominante": "Two year",
+      "Contract predominante (%)": 42.1274354923644,
+      "OnlineSecurity predominante": "Yes",
+      "OnlineSecurity predominante (%)": 58.767772511848335,
+      "PaymentMethod predominante": "Bank transfer (automatic)",
+      "PaymentMethod predominante (%)": 33.70194839389152
+    }
+  },
+  "correlacion": {
+    "tenure": {
+      "tenure": 1.0,
+      "MonthlyCharges": 0.25669976662853977,
+      "TotalCharges": 0.8296984390385438
+    },
+    "MonthlyCharges": {
+      "tenure": 0.25669976662853977,
+      "MonthlyCharges": 1.0,
+      "TotalCharges": 0.6541165704238033
+    },
+    "TotalCharges": {
+      "tenure": 0.8296984390385438,
+      "MonthlyCharges": 0.6541165704238033,
+      "TotalCharges": 1.0
+    }
+  },
+  "etica": [
+    {
+      "Modelo": "Regresión Logística",
+      "Variable": "gender",
+      "Grupo": "Female",
+      "Clientes": 687,
+      "Abandonos reales": 193,
+      "VP": 150,
+      "FN": 43,
+      "FP": 131,
+      "VN": 363,
+      "Recall (%)": 77.720207253886,
+      "Tasa FP (%)": 26.518218623481783
+    },
+    {
+      "Modelo": "Regresión Logística",
+      "Variable": "gender",
+      "Grupo": "Male",
+      "Clientes": 722,
+      "Abandonos reales": 181,
+      "VP": 144,
+      "FN": 37,
+      "FP": 153,
+      "VN": 388,
+      "Recall (%)": 79.55801104972376,
+      "Tasa FP (%)": 28.280961182994456
+    },
+    {
+      "Modelo": "Regresión Logística",
+      "Variable": "SeniorCitizen",
+      "Grupo": 0,
+      "Clientes": 1187,
+      "Abandonos reales": 276,
+      "VP": 203,
+      "FN": 73,
+      "FP": 223,
+      "VN": 688,
+      "Recall (%)": 73.55072463768117,
+      "Tasa FP (%)": 24.478594950603732
+    },
+    {
+      "Modelo": "Regresión Logística",
+      "Variable": "SeniorCitizen",
+      "Grupo": 1,
+      "Clientes": 222,
+      "Abandonos reales": 98,
+      "VP": 91,
+      "FN": 7,
+      "FP": 61,
+      "VN": 63,
+      "Recall (%)": 92.85714285714286,
+      "Tasa FP (%)": 49.193548387096776
+    },
+    {
+      "Modelo": "Árbol de Decisión",
+      "Variable": "gender",
+      "Grupo": "Female",
+      "Clientes": 687,
+      "Abandonos reales": 193,
+      "VP": 151,
+      "FN": 42,
+      "FP": 127,
+      "VN": 367,
+      "Recall (%)": 78.23834196891191,
+      "Tasa FP (%)": 25.708502024291498
+    },
+    {
+      "Modelo": "Árbol de Decisión",
+      "Variable": "gender",
+      "Grupo": "Male",
+      "Clientes": 722,
+      "Abandonos reales": 181,
+      "VP": 142,
+      "FN": 39,
+      "FP": 150,
+      "VN": 391,
+      "Recall (%)": 78.45303867403315,
+      "Tasa FP (%)": 27.726432532347506
+    },
+    {
+      "Modelo": "Árbol de Decisión",
+      "Variable": "SeniorCitizen",
+      "Grupo": 0,
+      "Clientes": 1187,
+      "Abandonos reales": 276,
+      "VP": 208,
+      "FN": 68,
+      "FP": 222,
+      "VN": 689,
+      "Recall (%)": 75.36231884057972,
+      "Tasa FP (%)": 24.36882546652031
+    },
+    {
+      "Modelo": "Árbol de Decisión",
+      "Variable": "SeniorCitizen",
+      "Grupo": 1,
+      "Clientes": 222,
+      "Abandonos reales": 98,
+      "VP": 85,
+      "FN": 13,
+      "FP": 55,
+      "VN": 69,
+      "Recall (%)": 86.73469387755102,
+      "Tasa FP (%)": 44.354838709677416
+    },
+    {
+      "Modelo": "Random Forest",
+      "Variable": "gender",
+      "Grupo": "Female",
+      "Clientes": 687,
+      "Abandonos reales": 193,
+      "VP": 145,
+      "FN": 48,
+      "FP": 106,
+      "VN": 388,
+      "Recall (%)": 75.12953367875647,
+      "Tasa FP (%)": 21.45748987854251
+    },
+    {
+      "Modelo": "Random Forest",
+      "Variable": "gender",
+      "Grupo": "Male",
+      "Clientes": 722,
+      "Abandonos reales": 181,
+      "VP": 140,
+      "FN": 41,
+      "FP": 129,
+      "VN": 412,
+      "Recall (%)": 77.34806629834254,
+      "Tasa FP (%)": 23.844731977818853
+    },
+    {
+      "Modelo": "Random Forest",
+      "Variable": "SeniorCitizen",
+      "Grupo": 0,
+      "Clientes": 1187,
+      "Abandonos reales": 276,
+      "VP": 199,
+      "FN": 77,
+      "FP": 181,
+      "VN": 730,
+      "Recall (%)": 72.10144927536231,
+      "Tasa FP (%)": 19.868276619099888
+    },
+    {
+      "Modelo": "Random Forest",
+      "Variable": "SeniorCitizen",
+      "Grupo": 1,
+      "Clientes": 222,
+      "Abandonos reales": 98,
+      "VP": 86,
+      "FN": 12,
+      "FP": 54,
+      "VN": 70,
+      "Recall (%)": 87.75510204081633,
+      "Tasa FP (%)": 43.54838709677419
+    },
+    {
+      "Modelo": "XGBoost",
+      "Variable": "gender",
+      "Grupo": "Female",
+      "Clientes": 687,
+      "Abandonos reales": 193,
+      "VP": 144,
+      "FN": 49,
+      "FP": 122,
+      "VN": 372,
+      "Recall (%)": 74.61139896373057,
+      "Tasa FP (%)": 24.696356275303643
+    },
+    {
+      "Modelo": "XGBoost",
+      "Variable": "gender",
+      "Grupo": "Male",
+      "Clientes": 722,
+      "Abandonos reales": 181,
+      "VP": 145,
+      "FN": 36,
+      "FP": 140,
+      "VN": 401,
+      "Recall (%)": 80.11049723756905,
+      "Tasa FP (%)": 25.87800369685767
+    },
+    {
+      "Modelo": "XGBoost",
+      "Variable": "SeniorCitizen",
+      "Grupo": 0,
+      "Clientes": 1187,
+      "Abandonos reales": 276,
+      "VP": 203,
+      "FN": 73,
+      "FP": 205,
+      "VN": 706,
+      "Recall (%)": 73.55072463768117,
+      "Tasa FP (%)": 22.502744237102085
+    },
+    {
+      "Modelo": "XGBoost",
+      "Variable": "SeniorCitizen",
+      "Grupo": 1,
+      "Clientes": 222,
+      "Abandonos reales": 98,
+      "VP": 86,
+      "FN": 12,
+      "FP": 57,
+      "VN": 67,
+      "Recall (%)": 87.75510204081633,
+      "Tasa FP (%)": 45.96774193548387
+    }
+  ],
+  "regresion_cv": {
+    "Sin Feature Engineering": {
+      "MAE": 0.784795902618655,
+      "MSE": 1.0640930052237076,
+      "RMSE": 1.0311603528732962,
+      "R2": 0.9988267290636097
+    },
+    "Con Feature Engineering": {
+      "MAE": 0.784795902618656,
+      "MSE": 1.0640930052237123,
+      "RMSE": 1.0311603528732984,
+      "R2": 0.9988267290636097
+    }
+  },
+  "parametros": {
+    "Regresión Logística": {
+      "C": 0.1,
+      "class_weight": "balanced"
+    },
+    "Árbol de Decisión": {
+      "class_weight": "balanced",
+      "max_depth": 3,
+      "min_samples_split": 2
+    },
+    "Random Forest": {
+      "class_weight": "balanced",
+      "max_depth": 10,
+      "min_samples_leaf": 5
+    },
+    "XGBoost": {
+      "learning_rate": 0.05,
+      "max_depth": 5,
+      "n_estimators": 200,
+      "scale_pos_weight": 2.768561872909699
+    }
+  },
+  "control_cv": {
+    "Random Forest": {
+      "Parámetros": {
+        "modelo__class_weight": "balanced",
+        "modelo__max_depth": 7,
+        "modelo__min_samples_leaf": 20
+      },
+      "F1 train (%)": 65.7679724184064,
+      "F1 CV (%)": 63.44778218414477,
+      "Brecha pp": 2.320190234261621,
+      "DE CV pp": 1.5148652028512992
+    },
+    "XGBoost": {
+      "Parámetros": {
+        "modelo__learning_rate": 0.05,
+        "modelo__max_depth": 2,
+        "modelo__n_estimators": 200,
+        "modelo__scale_pos_weight": 2.768561872909699
+      },
+      "F1 train (%)": 64.60763579405608,
+      "F1 CV (%)": 63.32718454546624,
+      "Brecha pp": 1.2804512485898423,
+      "DE CV pp": 1.8185542260810779
+    }
+  },
+  "candidatos_cv": {
+    "Regresión Logística": {
+      "F1 train (%)": 63.37361435558767,
+      "F1 CV (%)": 62.96289760978,
+      "Brecha pp": 0.41071674580767104,
+      "DE CV pp": 2.137435809291075
+    },
+    "Árbol de Decisión": {
+      "F1 train (%)": 62.232886761428354,
+      "F1 CV (%)": 61.93539721212385,
+      "Brecha pp": 0.2974895493044971,
+      "DE CV pp": 1.8193840526561946
+    },
+    "Random Forest": {
+      "F1 train (%)": 65.7679724184064,
+      "F1 CV (%)": 63.44778218414477,
+      "Brecha pp": 2.320190234261621,
+      "DE CV pp": 1.5148652028512992
+    },
+    "XGBoost": {
+      "F1 train (%)": 64.60763579405608,
+      "F1 CV (%)": 63.32718454546624,
+      "Brecha pp": 1.2804512485898423,
+      "DE CV pp": 1.8185542260810779
+    }
+  },
+  "control_test": {
+    "Regresión Logística": {
+      "F1": 0.6176470588235294,
+      "Recall": 0.786096256684492,
+      "Precision": 0.5086505190311419,
+      "ROC-AUC": 0.8407527965072722,
+      "VP": 294,
+      "FP": 284,
+      "FN": 80,
+      "VN": 751
+    },
+    "Árbol de Decisión": {
+      "F1": 0.6207627118644068,
+      "Recall": 0.7834224598930482,
+      "Precision": 0.5140350877192983,
+      "ROC-AUC": 0.8144126688883723,
+      "VP": 293,
+      "FP": 277,
+      "FN": 81,
+      "VN": 758
+    },
+    "Random Forest": {
+      "F1": 0.6306878306878307,
+      "Recall": 0.7967914438502673,
+      "Precision": 0.521891418563923,
+      "ROC-AUC": 0.8426063706114857,
+      "VP": 298,
+      "FP": 273,
+      "FN": 76,
+      "VN": 762
+    },
+    "XGBoost": {
+      "F1": 0.6229166666666667,
+      "Recall": 0.7994652406417112,
+      "Precision": 0.5102389078498294,
+      "ROC-AUC": 0.8446963238523341,
+      "VP": 299,
+      "FP": 287,
+      "FN": 75,
+      "VN": 748
+    }
+  },
+  "costos_control": {
+    "1": {
+      "Regresión Logística": 364,
+      "Árbol de Decisión": 358,
+      "Random Forest": 349,
+      "XGBoost": 362
+    },
+    "2": {
+      "Regresión Logística": 444,
+      "Árbol de Decisión": 439,
+      "Random Forest": 425,
+      "XGBoost": 437
+    },
+    "4": {
+      "Regresión Logística": 604,
+      "Árbol de Decisión": 601,
+      "Random Forest": 577,
+      "XGBoost": 587
+    },
+    "6": {
+      "Regresión Logística": 764,
+      "Árbol de Decisión": 763,
+      "Random Forest": 729,
+      "XGBoost": 737
+    },
+    "14": {
+      "Regresión Logística": 1404,
+      "Árbol de Decisión": 1411,
+      "Random Forest": 1337,
+      "XGBoost": 1337
+    },
+    "20": {
+      "Regresión Logística": 1884,
+      "Árbol de Decisión": 1897,
+      "Random Forest": 1793,
+      "XGBoost": 1787
+    }
+  },
+  "etica_control": {
+    "0": {
+      "FP": 216,
+      "VN": 695,
+      "Tasa FP (%)": 23.71020856201976
+    },
+    "1": {
+      "FP": 57,
+      "VN": 67,
+      "Tasa FP (%)": 45.96774193548387
+    }
+  },
+  "candidato_final": "Random Forest",
+  "regresion_prueba": {
+    "Sin Feature Engineering": {
+      "MAE": 0.7789354732470025,
+      "MSE": 1.0273409284218238,
+      "RMSE": 1.0135782793755121,
+      "R2": 0.9988499142520024,
+      "Predicciones": 1409
+    },
+    "Con Feature Engineering": {
+      "MAE": 0.7789354732470016,
+      "MSE": 1.0273409284218227,
+      "RMSE": 1.0135782793755117,
+      "R2": 0.9988499142520024,
+      "Predicciones": 1409
+    }
+  },
+  "feature_importance": {
+    "Contract": {
+      "Importancia (%)": 26.79141825583411,
+      "Seleccionada": true
+    },
+    "tenure": {
+      "Importancia (%)": 12.542997775149967,
+      "Seleccionada": true
+    },
+    "OnlineSecurity": {
+      "Importancia (%)": 12.113225292300914,
+      "Seleccionada": true
+    },
+    "InternetService": {
+      "Importancia (%)": 8.8940335416027,
+      "Seleccionada": false
+    },
+    "TechSupport": {
+      "Importancia (%)": 8.521285349125183,
+      "Seleccionada": false
+    },
+    "TotalCharges": {
+      "Importancia (%)": 7.820889101716205,
+      "Seleccionada": false
+    },
+    "PaymentMethod": {
+      "Importancia (%)": 5.054443260875862,
+      "Seleccionada": true
+    },
+    "MonthlyCharges": {
+      "Importancia (%)": 3.996485698691383,
+      "Seleccionada": true
+    },
+    "OnlineBackup": {
+      "Importancia (%)": 3.485517162592776,
+      "Seleccionada": false
+    },
+    "DeviceProtection": {
+      "Importancia (%)": 2.7111426701110353,
+      "Seleccionada": false
+    },
+    "StreamingTV": {
+      "Importancia (%)": 1.9168862933801003,
+      "Seleccionada": false
+    },
+    "PaperlessBilling": {
+      "Importancia (%)": 1.507716838043097,
+      "Seleccionada": false
+    },
+    "StreamingMovies": {
+      "Importancia (%)": 1.4864638207059493,
+      "Seleccionada": false
+    },
+    "MultipleLines": {
+      "Importancia (%)": 0.8037408795458598,
+      "Seleccionada": false
+    },
+    "Dependents": {
+      "Importancia (%)": 0.6724005966571472,
+      "Seleccionada": false
+    },
+    "Partner": {
+      "Importancia (%)": 0.6617533935041149,
+      "Seleccionada": false
+    },
+    "gender": {
+      "Importancia (%)": 0.5197007238413811,
+      "Seleccionada": false
+    },
+    "PhoneService": {
+      "Importancia (%)": 0.28707180792570763,
+      "Seleccionada": false
+    },
+    "SeniorCitizen": {
+      "Importancia (%)": 0.2128275383965215,
+      "Seleccionada": false
+    }
+  },
+  "variables_segmentacion": [
+    "Contract",
+    "tenure",
+    "OnlineSecurity",
+    "PaymentMethod",
+    "MonthlyCharges"
+  ],
+  "kmeans_cinco": [
+    {
+      "K": 2,
+      "Inercia": 16275.51581197893,
+      "Silhouette": 0.26128652727173485
+    },
+    {
+      "K": 3,
+      "Inercia": 12167.553969234552,
+      "Silhouette": 0.2877777489232681
+    },
+    {
+      "K": 4,
+      "Inercia": 10839.641448592269,
+      "Silhouette": 0.2589445236403148
+    },
+    {
+      "K": 5,
+      "Inercia": 9818.180137578101,
+      "Silhouette": 0.24546640983427095
+    },
+    {
+      "K": 6,
+      "Inercia": 8984.253850839723,
+      "Silhouette": 0.2336886280381113
+    },
+    {
+      "K": 7,
+      "Inercia": 8279.447465543382,
+      "Silhouette": 0.2413422615363043
+    },
+    {
+      "K": 8,
+      "Inercia": 7827.120065461886,
+      "Silhouette": 0.24328798415073175
+    }
+  ],
+  "k_final": 3,
+  "pca": {
+    "dimensiones_originales": 12,
+    "varianza_explicada_pct": [
+      36.640519654741304,
+      28.726461544727766
+    ],
+    "total_pct": 65.36698119946907
+  }
+}
